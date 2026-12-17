@@ -15,7 +15,7 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="DES_implementation.cpp">
+    <ClCompile Include="DES.c">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
