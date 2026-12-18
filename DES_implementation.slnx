@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="DES_implementation/DES_implementation.vcxproj" />
+  <Project Path="DES_implementation/DES_implementation.vcxproj" Id="5bba22f0-a6e3-4ecb-9a5b-1c58c3850c9b" />
 </Solution>
